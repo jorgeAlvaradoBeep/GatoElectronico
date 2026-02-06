@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\jorge\\\\AppData\\\\Local\\\\Arduino15\\\\packages\\\\esp32\"\")"
+    ]
+  }
+}
